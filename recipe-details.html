@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles/recipe-details.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="styles/home.css">
+</head>
+
+
+
+<!-- <div class="action-buttons">
+    <div class="btn-group">
+        <button class="circle-btn"><i class="fas fa-print"></i></button>
+        <span>PRINT</span>
+    </div>
+    <div class="btn-group">
+        <button class="circle-btn"><i class="fas fa-upload"></i></button>
+        <span>SHARE</span>
+    </div>
+</div> -->
+
+<body class="inter">
+    <header>
+        <div id="navbar"></div>
+
+        <hr class="divider">
+    </header>
+
+    <main class="main">
+        <section class="recipe-container">
+            <div class="header-main">
+                <h1 class="recipe-title">Health Japanese Fried Rice</h1>
+                <div class="action-buttons">
+                    <div class="btn-group">
+                        <button class="circle-btn"><i class="fas fa-print"></i></button>
+                        <span>PRINT</span>
+                    </div>
+                    <div class="btn-group">
+                        <button class="circle-btn"><i class="fas fa-upload"></i></button>
+                        <span>SHARE</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="recipe-meta">
+                <div class="meta-item author">
+                    <img src="assets/images/person.png" alt="John Smith" class="author-img">
+                    <div>
+                        <strong>John Smith</strong>
+                        <p>15 March 2022</p>
+                    </div>
+                </div>
+                <div class="meta-item info-block">
+                    <i class="fas fa-stopwatch"></i>
+                    <div>
+                        <span class="label">PREP TIME</span>
+                        <p>15 Minutes</p>
+                    </div>
+                </div>
+                <div class="meta-item info-block">
+                    <i class="fas fa-stopwatch"></i>
+                    <div>
+                        <span class="label">COOK TIME</span>
+                        <p>15 Minutes</p>
+                    </div>
+                </div>
+                <div class="meta-item info-block no-border">
+                    <i class="fas fa-utensils"></i>
+                    <p class="category">Chicken</p>
+                </div>
+            </div>
+
+            <div class="main-layout">
+                <div class="video-container">
+                    <div class="video-wrapper">
+                        <iframe width="560" height="315"
+                            src="https://www.youtube.com/embed/3XjoaHURg6M?si=EzXWrQ-QMQGGkFnL"
+                            title="YouTube video player" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                </div>
+
+                <aside class="nutrition-card">
+                    <h3>Nutrition Information</h3>
+                    <ul class="nutrition-list">
+                        <li><span>Calories</span> <strong>219.9 kcal</strong></li>
+                        <li><span>Total Fat</span> <strong>10.7 g</strong></li>
+                        <li><span>Protein</span> <strong>7.9 g</strong></li>
+                        <li><span>Carbohydrate</span> <strong>22.3 g</strong></li>
+                        <li><span>Cholesterol</span> <strong>37.4 mg</strong></li>
+                    </ul>
+                    <p class="nutrition-footer">
+                        adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                    </p>
+                </aside>
+            </div>
+            <article class="recipe-description">
+                <p>
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore
+                    et dolore magna aliqua.
+                    Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+                    consequat.
+                    Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
+                    pariatur.
+                    Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id
+                    est laborum.
+                </p>
+            </article>
+        </section>
+
+        <section class="recipe-area">
+            <div class="main-wrapper">
+
+                <div class="left-box">
+                    <h2 class="title-text">Ingredients</h2>
+
+                    <div class="food-group">
+                        <h3 class="small-title">For main dish</h3>
+                        <ul class="list">
+                            <li class="item">
+                                <input type="checkbox" id="m1" class="circle-check" checked>
+                                <label for="m1">Lorem ipsum dolor sit amet</label>
+                            </li>
+                            <li class="item">
+                                <input type="checkbox" id="m2" class="circle-check">
+                                <label for="m2">Lorem ipsum dolor sit amet</label>
+                            </li>
+                            <li class="item">
+                                <input type="checkbox" id="m3" class="circle-check">
+                                <label for="m2">Lorem ipsum dolor sit amet</label>
+                            </li>
+                            <li class="item">
+                                <input type="checkbox" id="m4" class="circle-check">
+                                <label for="m2">Lorem ipsum dolor sit amet</label>
+                            </li>
+                            <li class="item">
+                                <input type="checkbox" id="m5" class="circle-check">
+                                <label for="m2">Lorem ipsum dolor sit amet</label>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="food-group">
+                        <h3 class="small-title">For the sauce</h3>
+                        <ul class="list">
+                            <li class="item">
+                                <input type="checkbox" id="s1" class="circle-check">
+                                <label for="s1">Lorem ipsum dolor sit amet</label>
+                            </li>
+                            <li class="item">
+                                <input type="checkbox" id="s2" class="circle-check">
+                                <label for="s1">Lorem ipsum dolor sit amet</label>
+                            </li>
+                            <li class="item">
+                                <input type="checkbox" id="s3" class="circle-check">
+                                <label for="s1">Lorem ipsum dolor sit amet</label>
+                            </li>
+                            <li class="item">
+                                <input type="checkbox" id="s4" class="circle-check">
+                                <label for="s1">Lorem ipsum dolor sit amet</label>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <aside class="right-box">
+                    <h2 class="title-text">Other Recipe</h2>
+                    <div class="card-stack">
+                        <div class="small-card">
+                            <div class="photo">
+                                <img src="assets/images/image 26-13.jpg">
+                            </div>
+                            <div class="info">
+                                <h4>Chicken Meatball with Creamy Chees...</h4>
+                                <p>By Andreas Paula</p>
+                            </div>
+                        </div>
+
+                        <div class="small-card">
+                            <div class="photo">
+                                <img src="assets/images/image 26-15.jpg">
+                            </div>
+                            <div class="info">
+                                <h4>The Creamiest Creamy Chicken an...</h4>
+                                <p>By Andreas Paula</p>
+                            </div>
+                        </div>
+
+
+                        <div class="small-card">
+                            <div class="photo">
+                                <img src="assets/images/image 26-12.jpg">
+                            </div>
+                            <div class="info">
+                                <h4>The Best Easy One Pot Chicken and Rice</h4>
+                                <p>By Andreas Paula</p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="ad-box">
+                        <img src="assets/images/card.png">
+                    </div>
+                </aside>
+
+            </div>
+        </section>
+
+        <section class="directions-area">
+            <h2 class="title-text">Directions</h2>
+
+            <div class="step-box">
+                <div class="step-header">
+                    <input type="checkbox" id="step1" class="circle-check">
+                    <label for="step1" class="step-title">1. Lorem ipsum dolor sit amet</label>
+                </div>
+
+                <div class="step-content">
+                    <p class="step-text">
+                        Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia
+                        consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est,
+                        qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit.
+                    </p>
+
+                    <div class="step-image">
+                        <img src="assets/images/lady.png" alt="Cooking lady">
+                    </div>
+
+                    <p class="step-text">
+                        Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia
+                        consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est,
+                        qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit.
+                    </p>
+                </div>
+            </div>
+
+            <hr class="line">
+
+            <div class="step-box">
+                <div class="step-header">
+                    <input type="checkbox" id="step2" class="circle-check">
+                    <label for="step2" class="step-title">2. Lorem ipsum dolor sit amet</label>
+                </div>
+                <div class="step-content">
+                    <p class="step-text">
+                        Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia
+                        consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est,
+                        qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius
+                        modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem.
+                    </p>
+                </div>
+            </div>
+
+            <hr class="line">
+
+            <div class="step-box">
+                <div class="step-header">
+                    <input type="checkbox" id="step2" class="circle-check">
+                    <label for="step2" class="step-title">2. Lorem ipsum dolor sit amet</label>
+                </div>
+                <div class="step-content">
+                    <p class="step-text">
+                        Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia
+                        consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est,
+                        qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius
+                        modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem.
+                    </p>
+                </div>
+            </div>
+            <hr class="line">
+        </section>
+
+        <section class="newsletter-card">
+            <img src="assets/images/kisspng-salad-salad-fresh-food.png" class="floating-img salad-left"
+                alt="Salad ingredients">
+            <img src="assets/images/rucola-png.png" class="floating-img rucola-mid" alt="Rucola leaf">
+            <img src="assets/images/Photo-plate.png" class="floating-img plate-right" alt="Salad plate">
+
+            <div class="content">
+                <h1>Deliciousness to your inbox</h1>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore
+                    et dolore magna aliqua.</p>
+
+                <form class="subscribe-form">
+                    <input type="email" placeholder="Your email address..." required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+        </section>
+
+        <section class="recipes-again">
+            <h2 style="text-align: center; margin-bottom: 50px; font-size: 36px;">You may like these recipe too</h2>
+            <div class="recipe-cards-again">
+                <a href="recipe-details.html">
+                    <div class="recipe-card-again">
+                        <img src="assets/images/image 26-8.jpg" alt="">
+                        <h3>Big and Juicy Wagyu Beef Cheeseburger</h3>
+                        <div class="time-fork">
+                            <div class="time-fork-content">
+                                <i class="fa-solid fa-stopwatch"></i>
+                                <p>30 Minutes</p>
+                            </div>
+                            <div class="time-fork-content">
+                                <i class="fa-solid fa-utensils"></i>
+                                <p>Snack</p>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+                <a href="recipe-details.html">
+                    <div class="recipe-card-again">
+                        <img src="assets/images/image 26-11.jpg" alt="">
+                        <h3>Fresh Lime Roasted Salmon with Ginger Sauce</h3>
+                        <div class="time-fork">
+                            <div class="time-fork-content">
+                                <i class="fa-solid fa-stopwatch"></i>
+                                <p>30 Minutes</p>
+                            </div>
+                            <div class="time-fork-content">
+                                <i class="fa-solid fa-utensils"></i>
+                                <p>Fish</p>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+                <a href="recipe-details.html">
+                    <div class="recipe-card-again">
+                        <img src="assets/images/image 26-14.jpg" alt="">
+                        <h3>Strawberry Oatmeal Pancake with Honey Syrup</h3>
+                        <div class="time-fork">
+                            <div class="time-fork-content">
+                                <i class="fa-solid fa-stopwatch"></i>
+                                <p>30 Minutes</p>
+                            </div>
+                            <div class="time-fork-content">
+                                <i class="fa-solid fa-utensils"></i>
+                                <p>Breakfast</p>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+                <a href="recipe-details.html">
+                    <div class="recipe-card-again">
+                        <img src="assets/images/image 26-10.jpg" alt="">
+                        <h3>Fresh and Healthy Mixed Mayonnaise Salad</h3>
+                        <div class="time-fork">
+                            <div class="time-fork-content">
+                                <i class="fa-solid fa-stopwatch"></i>
+                                <p>30 Minutes</p>
+                            </div>
+                            <div class="time-fork-content">
+                                <i class="fa-solid fa-utensils"></i>
+                                <p>Healthy</p>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <div id="footer"></div>
+    
+    <script>
+        fetch('navbar.html')
+            .then(res => res.text())
+            .then(data => {
+                document.getElementById('navbar').innerHTML = data;
+            });
+    </script>
+
+    <script>
+        fetch('footer.html')
+            .then(res => res.text())
+            .then(data => {
+                document.getElementById('footer').innerHTML = data;
+            });
+    </script>
+</body>
+
+</html>

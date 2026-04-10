@@ -1,0 +1,72 @@
+.about-us {
+  padding: 80px 20px;
+  font-family: sans-serif;
+}
+
+.about-container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.about-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.main-title {
+  font-size: 48px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.intro-text {
+  max-width: 700px;
+  margin: 0 auto;
+  color: #7f7f7f;
+  line-height: 1.6;
+}
+
+.story-photo {
+  width: 100%;
+  margin-bottom: 60px;
+}
+
+.story-photo img {
+  width: 100%;
+  border-radius: 30px; /* Matching the big chef and interview images */
+  display: block;
+}
+
+.story-row {
+  display: flex;
+  gap: 60px;
+  align-items: flex-start;
+}
+
+.story-left, .story-right {
+  flex: 1;
+}
+
+.sub-title {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.story-text {
+  color: #7f7f7f;
+  line-height: 1.8;
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+/* Mobile Fix */
+@media (max-width: 800px) {
+  .main-title {
+    font-size: 36px;
+  }
+  .story-row {
+    flex-direction: column;
+    gap: 30px;
+  }
+}

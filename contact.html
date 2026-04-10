@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles/contact.css">
+    <link rel="stylesheet" href="styles/home.css">
+    <link rel="stylesheet" href="styles/recipe-details.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+
+<body class="inter">
+    <header>
+        <div id="navbar"></div>
+        <hr class="divider">
+    </header>
+
+
+    <main>
+        <section class="contact-section">
+            <h1 class="contact-title">Contact us</h1>
+            <div class="contact-container">
+                <div class="chef-image-box">
+                    <img src="assets/images/thumb.png" alt="Chef giving thumbs up">
+                </div>
+                <div class="form-box">
+                    <form action="#">
+
+                        <div class="form-row">
+                            <div class="input-group">
+                                <label>NAME</label>
+                                <input type="text" placeholder="Enter your name...">
+                            </div>
+                            <div class="input-group">
+                                <label>EMAIL ADDRESS</label>
+                                <input type="email" placeholder="Your email address...">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="input-group">
+                                <label>SUBJECT</label>
+                                <input type="text" placeholder="Enter subject...">
+                            </div>
+                            <div class="input-group">
+                                <label>ENQUIRY TYPE</label>
+                                <select>
+                                    <option>Advertising</option>
+                                    <option>General Question</option>
+                                    <option>Recipe Feedback</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="input-group full-width">
+                            <label>MESSAGES</label>
+                            <textarea placeholder="Enter your messages..."></textarea>
+                        </div>
+
+                        <button type="submit" class="submit-btn">Submit</button>
+
+                    </form>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="newsletter-card">
+            <img src="assets/images/kisspng-salad-salad-fresh-food.png" class="floating-img salad-left"
+                alt="Salad ingredients">
+            <img src="assets/images/rucola-png.png" class="floating-img rucola-mid" alt="Rucola leaf">
+            <img src="assets/images/Photo-plate.png" class="floating-img plate-right" alt="Salad plate">
+
+            <div class="content">
+                <h1>Deliciousness to your inbox</h1>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore
+                    et dolore magna aliqua.</p>
+
+                <form class="subscribe-form">
+                    <input type="email" placeholder="Your email address..." required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+        </section>
+
+        <section class="recipes-again">
+            <h2 style="text-align: center; margin-bottom: 50px; font-size: 36px;">You may like these recipe too</h2>
+            <div class="recipe-cards-again">
+                <a href="recipe-details.html">
+                    <div class="recipe-card-again">
+                        <img src="assets/images/image 26-8.jpg" alt="">
+                        <h3>Big and Juicy Wagyu Beef Cheeseburger</h3>
+                        <div class="time-fork">
+                            <div class="time-fork-content">
+                                <i class="fa-solid fa-stopwatch"></i>
+                                <p>30 Minutes</p>
+                            </div>
+                            <div class="time-fork-content">
+                                <i class="fa-solid fa-utensils"></i>
+                                <p>Snack</p>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+                <a href="recipe-details.html">
+                    <div class="recipe-card-again">
+                        <img src="assets/images/image 26-11.jpg" alt="">
+                        <h3>Fresh Lime Roasted Salmon with Ginger Sauce</h3>
+                        <div class="time-fork">
+                            <div class="time-fork-content">
+                                <i class="fa-solid fa-stopwatch"></i>
+                                <p>30 Minutes</p>
+                            </div>
+                            <div class="time-fork-content">
+                                <i class="fa-solid fa-utensils"></i>
+                                <p>Fish</p>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+                <a href="recipe-details.html">
+                    <div class="recipe-card-again">
+                        <img src="assets/images/image 26-14.jpg" alt="">
+                        <h3>Strawberry Oatmeal Pancake with Honey Syrup</h3>
+                        <div class="time-fork">
+                            <div class="time-fork-content">
+                                <i class="fa-solid fa-stopwatch"></i>
+                                <p>30 Minutes</p>
+                            </div>
+                            <div class="time-fork-content">
+                                <i class="fa-solid fa-utensils"></i>
+                                <p>Breakfast</p>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+                <a href="recipe-details.html">
+                    <div class="recipe-card-again">
+                        <img src="assets/images/image 26-10.jpg" alt="">
+                        <h3>Fresh and Healthy Mixed Mayonnaise Salad</h3>
+                        <div class="time-fork">
+                            <div class="time-fork-content">
+                                <i class="fa-solid fa-stopwatch"></i>
+                                <p>30 Minutes</p>
+                            </div>
+                            <div class="time-fork-content">
+                                <i class="fa-solid fa-utensils"></i>
+                                <p>Healthy</p>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </section>
+    </main>
+
+
+    <footer>
+
+        <div id="footer"></div>
+    </footer>
+
+    <script>
+        fetch('navbar.html')
+            .then(res => res.text())
+            .then(data => {
+                document.getElementById('navbar').innerHTML = data;
+            });
+    </script>
+
+    <script>
+        fetch('footer.html')
+            .then(res => res.text())
+            .then(data => {
+                document.getElementById('footer').innerHTML = data;
+            });
+    </script>
+</body>
+
+</html>

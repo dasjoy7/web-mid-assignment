@@ -1,0 +1,145 @@
+.post-header {
+  padding: 60px 20px;
+  font-family: sans-serif;
+}
+
+.top-box {
+  max-width: 1000px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.main-title {
+  font-size: 54px;
+  font-weight: bold;
+  margin-bottom: 30px;
+  color: #000000;
+  letter-spacing: -1px;
+}
+
+.meta-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+.user {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.name {
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.date {
+  color: #7f7f7f;
+  font-size: 14px;
+  border-left: 1px solid #dddddd;
+  padding-left: 40px;
+}
+
+.intro-text {
+  max-width: 800px;
+  margin: 0 auto 50px;
+  color: #7f7f7f;
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+.hero-photo img {
+  width: 100%;
+  border-radius: 30px;
+  display: block;
+}
+
+
+.interview-section {
+  max-width: 1100px;
+  margin: 60px auto;
+  padding: 0 20px;
+  font-family: sans-serif;
+}
+
+.interview-container {
+  display: flex;
+  gap: 80px;
+}
+
+.interview-content {
+  flex: 3;
+}
+
+.share-sidebar {
+  flex: 1;
+  text-align: center;
+}
+
+.qa-block {
+  margin-bottom: 50px;
+}
+
+.question {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #000;
+}
+
+.answer {
+  color: #7f7f7f;
+  line-height: 1.8;
+  font-size: 16px;
+}
+
+.mid-photo img {
+  width: 100%;
+  border-radius: 30px;
+  margin: 20px 0;
+}
+
+.big-quote {
+  background: linear-gradient(90deg, #f7f7f7 0%, #ffffff 100%);
+  padding: 40px;
+  border-radius: 20px;
+  margin-top: 60px;
+  margin-bottom: 70px;
+}
+
+.big-quote p {
+  font-size: 32px;
+  font-weight: bold;
+  font-style: italic;
+  margin: 0;
+  line-height: 1.4;
+}
+
+.share-label {
+  font-size: 12px;
+  font-weight: bold;
+  margin-bottom: 30px;
+  letter-spacing: 1px;
+}
+
+.share-icons {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  align-items: center;
+}
+
+.share-icons a {
+  color: #000;
+  font-size: 20px;
+  text-decoration: none;
+}

@@ -1,0 +1,502 @@
+.inter {
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+}
+
+.lobster-regular {
+    font-family: "Lobster", sans-serif;
+    font-weight: 400;
+    font-size: 24px;
+}
+
+
+/* header-section css */
+.header-section {
+    display: flex;
+    justify-content: space-between;
+    border-radius: 40px;
+    overflow: hidden;
+    margin-top: 80px;
+    margin-left: 80px;
+    margin-right: 80px;
+}
+
+.header-contant {
+    background-color: #E7FAFE;
+    padding: 70px;
+}
+
+.header-contant-text h1 {
+    margin: 0;
+    margin-top: 40px;
+    font-weight: 600;
+    font-size: 64px;
+}
+
+.header-contant-text p {
+    font-weight: 300;
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+.header-img img {
+    height: 100%;
+}
+
+.hot-recipe {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    background-color: white;
+    border-radius: 30px;
+    padding: 13px 18px 13px 18px;
+    width: 156px;
+    box-shadow: 0 9px 8px 0 rgba(0, 0, 0, 0.2);
+}
+
+.hot-recipe h5 {
+    margin: 0;
+}
+
+.time-chicken {
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    gap: 15px;
+}
+
+.time-chicken-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 140px;
+    height: 40px;
+    gap: 10px;
+    background-color: rgba(0, 0, 0, 0.05);
+    border-radius: 30px;
+    padding: 5px 8px;
+}
+
+.time-chicken-content img {
+    height: 70%;
+}
+
+.author-view-racipe {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 80px;
+}
+
+.author {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.author-name h5 {
+    font-weight: bold;
+    font-size: 16px;
+    margin: 0;
+}
+
+.author-name p {
+    margin-top: 5px;
+    font-weight: 300;
+    font-size: 14px;
+}
+
+.primary-btn {
+    background-color: black;
+    color: white;
+    font-weight: 600;
+    font-size: 14px;
+    padding: 17px 25px;
+    border: none;
+    border-radius: 15px;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.primary-btn:hover {
+    background-color: rgb(94, 92, 92);
+}
+
+.main {
+    margin-left: 80px;
+    margin-right: 80px;
+}
+
+
+
+/* Categories CSS */
+.categories {
+    margin-top: 90px;
+    margin-bottom: 90px;
+}
+
+.categories-title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 50px;
+}
+
+.categories-title h1 {
+    font-size: 45px;
+    font-weight: 700;
+}
+
+.categories-title button {
+    background-color: #E7FAFE;
+    padding: 20px 27px;
+    border: none;
+    border-radius: 16px;
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.categorie-cards {
+    display: flex;
+    justify-content: space-around;
+    /* border: 2px solid tomato; */
+}
+
+.categorie-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* padding: 0px 40px; */
+    /* border: 2px solid magenta; */
+    border-radius: 20px;
+
+}
+
+.categorie-card img {
+    /* border: 2px solid darkred; */
+    width: 70%;
+    margin-left: 15px;
+}
+
+.categorie-card h4 {
+    margin: 0;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.c-1 {
+    background: linear-gradient(to top, rgba(112, 130, 70, 0.1), transparent);
+}
+
+.c-2 {
+    background: linear-gradient(to top, rgba(108, 198, 63, 0.1), transparent);
+}
+
+.c-3 {
+    background: linear-gradient(to top, rgba(204, 38, 27, 0.1), transparent);
+}
+
+.c-4 {
+    background: linear-gradient(to top, rgba(240, 158, 0, 0.1), transparent);
+}
+
+.c-5 {
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.05), transparent);
+}
+
+.c-6 {
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.05), transparent);
+}
+
+
+
+/* Recipes section css */
+.recipe-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 120px;
+}
+
+.recipe-header h2 {
+    font-weight: 500;
+    font-size: 48px;
+}
+
+.recipe-header p {
+    font-weight: 300;
+    font-size: 16px;
+    width: 800px;
+    text-align: center;
+}
+
+.recipe-cards {
+    display: flex;
+    flex-wrap: wrap;
+
+    justify-content: center;
+    gap: 40px;
+}
+
+.recipe-card {
+    width: 350px;
+    padding: 16px 16px;
+    overflow: hidden;
+    background: linear-gradient(to top, rgba(231, 249, 253, 1), transparent);
+    border-radius: 26px;
+}
+
+.recipe-card:hover {
+    background: linear-gradient(to bottom, rgb(105, 149, 161), transparent);
+    transition: 0.3s;
+}
+
+.recipe-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 26px;
+}
+
+.recipe-card h3 {
+    font-weight: 600;
+    font-size: 22px;
+}
+
+.recipes {
+    margin-bottom: 160px;
+}
+
+
+
+/* Chef section */
+.chef {
+    display: flex;
+    margin-bottom: 120px;
+}
+
+.chef-content {
+    margin: auto;
+}
+
+.chef-content h1 {
+    font-size: 48px;
+    font-weight: 500;
+}
+
+.chef-content p {
+    font-size: 16px;
+    font-weight: 300;
+}
+
+.chef-content button {
+    margin-top: 70px;
+}
+
+
+/* instagram section */
+.instagram {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 80px;
+    margin-bottom: 120px;
+    background: linear-gradient(to top, rgba(231, 249, 253, 1), transparent);
+    border: none;
+    padding-bottom: 50px;
+    margin-left: -80px;
+    margin-right: -80px;
+}
+
+.insta-title h1 {
+    font-weight: 600;
+    font-size: 48px;
+}
+
+.insta-title p {
+    font-size: 16px;
+    font-weight: 300;
+}
+
+.insta-pic {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+
+/* Recipe again */
+.recipes-again {
+    margin-bottom: 160px;
+}
+
+.recipe-header-again {
+    display: flex;
+    align-items: center;
+    margin-bottom: 60px;
+    margin: 40px 110px;
+}
+
+.recipe-header-again h2 {
+    font-weight: 600;
+    font-size: 40px;
+    text-align: left;
+}
+
+.recipe-header-again p {
+    font-weight: 300;
+    font-size: 14px;
+    width: 800px;
+    text-align: left;
+}
+
+.recipe-cards-again {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.recipe-cards-again a {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+.recipe-card-again {
+    width: 250px;
+    padding: 10px 10px;
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+.recipe-card-again:hover {
+    background: linear-gradient(to bottom, rgb(185, 200, 204), transparent);
+    /* transition: 0.8s; */
+}
+
+.recipe-card-again img {
+    width: 100%;
+    height: auto;
+    border-radius: 26px;
+}
+
+.recipe-card-again h3 {
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.time-fork {
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    gap: 15px;
+}
+
+.time-fork-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 120px;
+    height: 25px;
+    gap: 10px;
+    padding: 5px 8px;
+}
+
+.time-fork-content p {
+    font-size: 14px;
+}
+
+
+
+/* Inbox section */
+.newsletter-card {
+    position: relative;
+    background-color: #e3f9ff;
+    border-radius: 40px;
+    padding: 60px 20px;
+    text-align: center;
+    max-width: 1000px;
+    margin: auto;
+    margin-bottom: 140px;
+    overflow: hidden;
+}
+
+.content {
+    position: relative;
+    z-index: 10;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.content h1 {
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #000;
+}
+
+.content p {
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 70px;
+}
+
+
+.subscribe-form {
+    background: white;
+    padding: 10px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: space-between;
+    max-width: 450px;
+    margin: 0 auto;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.subscribe-form input {
+    border: none;
+    outline: none;
+    padding-left: 20px;
+    flex-grow: 1;
+    font-size: 16px;
+}
+
+.subscribe-form button {
+    background: black;
+    color: white;
+    border: none;
+    padding: 15px 35px;
+    border-radius: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: opacity 0.3s;
+}
+
+.subscribe-form button:hover {
+    opacity: 0.7;
+}
+
+
+.floating-img {
+    position: absolute;
+    pointer-events: none;
+}
+
+.salad-left {
+    left: -210px;
+    bottom: -130px;
+}
+
+.rucola-mid {
+    right: 25%;
+    bottom: 30%;
+    width: 100px;
+}
+
+.plate-right {
+    right: -150px;
+    bottom: -150px;
+}

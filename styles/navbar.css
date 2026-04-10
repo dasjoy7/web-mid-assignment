@@ -1,0 +1,61 @@
+.inter{
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+}
+
+.lobster-regular {
+  font-family: "Lobster", sans-serif;
+  font-weight: 400;
+  font-size: 24px;
+}
+.navbar{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.nav-options ul{
+    display: flex;
+    gap: 60px;
+}
+.nav-options ul li{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.nav-options ul li a{
+    display: flex;
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+    position: relative;
+    padding-bottom: 5px;
+    /* border: 2px solid tomato; */
+}
+.nav-options ul li a::after{
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 3px;
+    bottom: 0;
+    left: 50%;
+    background-color: orangered;
+    transition: all 0.2s ease-in-out;
+    transform: translateX(-50%);
+}
+.nav-options ul li a:hover::after{
+    width: 100%;
+}
+.nav-social-icons{
+    display: flex;
+    gap: 35px;
+    height: 23px;
+}
+.nav-social-icons a{
+    font-size: 23px;
+}
+.nav-social-icons a:hover{
+    color: orangered;
+}
+.divider{
+    opacity: 0.5;
+}
